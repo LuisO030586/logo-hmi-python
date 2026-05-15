@@ -1,0 +1,21 @@
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de log y datos temporales
+*.log
+*.csv
+
+# Configuraciones locales
+*.user
+*.local
+
+# Ocultos
+.DS_Store
+Thumbs.db
